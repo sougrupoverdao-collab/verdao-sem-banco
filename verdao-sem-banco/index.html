@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recadastramento | Grupo Verdão</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo"><div class="logo-fundo"><img src="logo-verdao.png" alt="Logo do Grupo Verdão" class="logo"></div><p>Programa de Doação de Frutas e Verduras</p></header>
+  <main class="container">
+    <section class="painel aviso"><h1>Recadastramento de instituições beneficiadas</h1><p>Preencha os dados, salve o PDF no seu dispositivo e assine o documento no <a href="https://assinador.iti.br/" target="_blank" rel="noopener noreferrer">Assinador GOV.BR</a>. Depois, encaminhe o arquivo assinado pelo canal oficial informado pela equipe do Grupo Verdão.</p><p class="destaque"><strong>Versão sem banco de dados:</strong> o site não registra cadastros e não recebe documentos. A instituição deve salvar o PDF e encaminhar o arquivo assinado por um canal oficial informado pelo Grupo Verdão.</p></section>
+    <form id="cadastro" class="painel">
+      <fieldset><legend>1. Dados da instituição</legend>
+        <div class="grade"><label class="largo">Nome da instituição <input name="instituicao" required autocomplete="organization"></label><label>CNPJ <input name="cnpj" inputmode="numeric" maxlength="18" required></label><label>CEP <input name="cep" inputmode="numeric" maxlength="9" required></label><label class="largo">Endereço completo <input name="endereco" required></label><label>Bairro <input name="bairro" required></label><label>Município <input name="municipio" required></label><label>Telefone fixo <input name="telefone"></label><label>Celular/WhatsApp <input name="whatsapp" required></label><label class="largo">E-mail <input name="email" type="email" required></label></div>
+      </fieldset>
+      <fieldset><legend>2. Responsável legal</legend>
+        <div class="grade"><label class="largo">Nome completo <input name="responsavel" required></label><label>Cargo/função <input name="cargo" required></label><label>CPF <input name="cpfResponsavel" inputmode="numeric" maxlength="14" required></label><label>Telefone/WhatsApp <input name="foneResponsavel" required></label><label>E-mail <input name="emailResponsavel" type="email" required></label></div>
+      </fieldset>
+      <fieldset><legend>3. Representante para retirada das doações</legend>
+        <div class="grade"><label class="largo">Nome completo <input name="representante" required></label><label>CPF <input name="cpfRepresentante" inputmode="numeric" maxlength="14" required></label><label>Telefone/WhatsApp <input name="foneRepresentante" required></label><label class="largo">Vínculo com a instituição <input name="vinculo" required></label></div>
+      </fieldset>
+      <fieldset><legend>4. Atividade da instituição</legend>
+        <div class="grade"><label>Tipo de instituição <select name="tipo" required><option value="">Selecione</option><option>ONG</option><option>Escola</option><option>Associação</option><option>Igreja</option><option>Outro</option></select></label><label>Número de pessoas beneficiadas <input name="quantidade" type="number" min="1" step="1" required></label><label>Frequência atual das doações <select name="frequencia" required><option value="">Selecione</option><option>Semanal</option><option>Quinzenal</option><option>Mensal</option></select></label><label>Dias preferenciais para retirada <input name="dias" required></label><label class="largo">Público beneficiado <input name="publico" required></label><label class="largo">Observações <textarea name="observacoes" rows="3"></textarea></label></div>
+      </fieldset>
+      <fieldset><legend>5. Declaração</legend><p>Declaro que as informações acima são verdadeiras e que a instituição está ciente de que as doações recebidas serão utilizadas exclusivamente para fins sociais e sem fins lucrativos, conforme diretrizes do Grupo Verdão.</p><label class="aceite"><input type="checkbox" name="aceite" required> Li e concordo com a declaração.</label></fieldset>
+      <button class="botao" type="submit">Gerar documento para salvar em PDF</button>
+    </form>
+    <section class="painel"><h2>6. Como encaminhar o PDF assinado</h2><p>Após assinar no GOV.BR, salve o PDF assinado no celular ou computador e envie pelo canal oficial informado pelo Grupo Verdão. <strong>Este site não recebe anexos e não armazena dados.</strong></p></section>
+  </main>
+  <footer>Grupo Verdão • Formulário para emissão de PDF (sem armazenamento online)</footer>
+  <div id="impressao" class="somente-impressao"></div>
+  <script src="script.js"></script>
+</body>
+</html>

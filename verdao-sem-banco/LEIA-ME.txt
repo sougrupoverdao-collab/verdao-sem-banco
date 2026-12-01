@@ -1,0 +1,13 @@
+SITE GRUPO VERDAO - SEM BANCO DE DADOS
+
+1. Abra esta pasta no VS Code.
+2. A logo ja esta incluida na pasta como logo-verdao.png. Ela foi recortada da foto do formulario enviado e pode ser substituida pela arte original em melhor resolucao, mantendo o mesmo nome.
+3. Abra index.html no navegador ou use a extensao Live Server.
+4. Preencha o formulario e clique em "Gerar documento para salvar em PDF".
+5. Na janela de impressao escolha "Salvar como PDF".
+6. Assine o arquivo no servico externo https://assinador.iti.br/ e salve-o.
+7. Encaminhe o PDF assinado ao Grupo Verdao por um canal oficial informado pela equipe.
+
+LIMITACOES: Esta versao nao registra cadastros, nao possui banco de dados, nao recebe anexos, nao envia e-mail e nao tem painel administrativo.
+
+IMPORTANTE: Antes de divulgar um link publico, aprove o texto institucional, o canal de recebimento e o aviso de privacidade para dados pessoais (LGPD).
